@@ -1,0 +1,23 @@
+{
+  "n": 36,
+  "fail_count": 8,
+  "fail_rate": 22.22222222222222,
+  "mean": 107.61111111111111,
+  "pipelines": {
+    "CI-build": {
+      "n": 12,
+      "fail": 3,
+      "avg": 67.08333333333333
+    },
+    "Integration-test": {
+      "n": 12,
+      "fail": 4,
+      "avg": 154
+    },
+    "CD-deploy": {
+      "n": 12,
+      "fail": 1,
+      "avg": 101.75
+    }
+  }
+}
